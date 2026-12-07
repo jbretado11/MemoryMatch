@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="navy">#162844</color>
+    <color name="teal">#17695E</color>
+    <color name="paper">#F5F3EE</color>
+    <color name="white">#FFFFFF</color>
+    <color name="muted">#526175</color>
+    <color name="card_back">#E2E9F4</color>
+    <color name="card_face">#FFF2CB</color>
+    <color name="card_match">#D3EDE2</color>
+    <color name="line">#C6D1DC</color>
+</resources>

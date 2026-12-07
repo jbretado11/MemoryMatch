@@ -1,0 +1,4 @@
+<menu xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <item android:id="@+id/action_hint" android:title="@string/hint" android:icon="@drawable/ic_hint" app:showAsAction="ifRoom|withText" />
+    <item android:id="@+id/action_restart" android:title="@string/restart" app:showAsAction="never" />
+</menu>

@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">MemoryMatch</string>
+    <string name="setup_title">A little focus.\nSix perfect pairs.</string>
+    <string name="setup_intro">Turn over two cards at a time. Remember what you see and match every pair before your moves run out.</string>
+    <string name="game_rules">12 cards · 6 pairs · 18 moves\nEach pair earns 100 points. Win to earn 10 bonus points for every move left.</string>
+    <string name="player_name_label">Your name</string>
+    <string name="default_player">Player</string>
+    <string name="start_game">Let’s play</string>
+    <string name="hint_rule">Need a hand? Use Hint once to reveal the board. It costs 50 points.</string>
+    <string name="player_greeting">Your turn, %1$s</string>
+    <string name="score_label">Score: %1$d</string>
+    <string name="moves_label">Moves left: %1$d</string>
+    <string name="pairs_label">Pairs: %1$d / 6</string>
+    <string name="status_ready">Choose a card to begin.</string>
+    <string name="status_first">Now choose a second card.</string>
+    <string name="status_mismatch">Not a pair. Remember these cards!</string>
+    <string name="status_try_again">Try another pair.</string>
+    <string name="status_won">All six pairs found! View your results below.</string>
+    <string name="status_lost">No moves left. View your results or try again.</string>
+    <string name="status_hint">Study the board, then tap Hide cards to keep playing. Your score includes a 50-point hint cost.</string>
+    <string name="hint">Hint</string>
+    <string name="hide_cards">Hide cards</string>
+    <string name="restart">Restart</string>
+    <string name="restart_title">Start a new game?</string>
+    <string name="restart_message">This round’s score will be reset and the cards will be shuffled.</string>
+    <string name="cancel">Keep playing</string>
+    <string name="view_results">View results</string>
+    <string name="card_back">?</string>
+    <string name="card_hidden_description">Card %1$d, face down</string>
+    <string name="card_face_description">Card %1$d, %2$s</string>
+    <string name="card_matched_description">Card %1$d, %2$s, matched</string>
+    <string name="hint_card_description">Card %1$d, %2$s, hint preview</string>
+    <string name="match_announcement">Match found. Pairs: %1$d. Score: %2$d.</string>
+    <string name="result_screen">Your results</string>
+    <string name="result_win">You matched them all!</string>
+    <string name="result_lose">One more round?</string>
+    <string name="result_win_message">Nice memory, %1$s. You found every pair.</string>
+    <string name="result_lose_message">Good effort, %1$s. Every round is a fresh chance.</string>
+    <string name="final_score">Score: %1$d</string>
+    <string name="result_detail">%1$d / 6 pairs found\n%2$d / 18 moves used</string>
+    <string name="result_hint_used">Hint used: 50 points deducted</string>
+    <string name="result_no_hint">No hint needed</string>
+    <string name="play_again">Play again</string>
+    <string name="share_score">Share score</string>
+    <string name="share_message">MemoryMatch score for %1$s: %2$d! Pairs: %3$d / 6. Moves: %4$d. Can you beat my score?</string>
+    <string name="no_share_app">No sharing app is available on this device.</string>
+    <string-array name="card_names">
+        <item>Sun</item><item>Moon</item><item>Star</item>
+        <item>Cloud</item><item>Leaf</item><item>Bolt</item>
+    </string-array>
+</resources>

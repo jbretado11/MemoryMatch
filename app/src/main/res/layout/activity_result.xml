@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/root" android:layout_width="match_parent" android:layout_height="match_parent"
+    android:orientation="vertical">
+    <com.google.android.material.appbar.MaterialToolbar android:id="@+id/toolbar"
+        android:layout_width="match_parent" android:layout_height="?attr/actionBarSize"
+        app:title="@string/result_screen" app:titleTextColor="@color/navy" />
+    <ScrollView android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="1"
+        android:fillViewport="true">
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:orientation="vertical" android:padding="24dp" android:gravity="center_horizontal">
+            <ImageView android:layout_width="88dp" android:layout_height="88dp" android:src="@drawable/ic_launcher"
+                android:importantForAccessibility="no" android:layout_marginBottom="24dp" />
+            <TextView android:id="@+id/result_title" style="@style/SectionTitle" android:layout_width="match_parent"
+                android:layout_height="wrap_content" android:gravity="center" />
+            <TextView android:id="@+id/result_message" android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:layout_marginTop="12dp" android:gravity="center" android:textColor="@color/muted" android:textSize="17sp" />
+            <LinearLayout android:id="@+id/result_panel" android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:orientation="vertical" android:background="@drawable/panel_background" android:padding="24dp"
+                android:layout_marginTop="28dp" android:gravity="center_horizontal">
+                <TextView android:id="@+id/result_score" android:layout_width="match_parent" android:layout_height="wrap_content"
+                    android:textColor="@color/teal" android:textSize="36sp" android:textStyle="bold" android:gravity="center" />
+                <TextView android:id="@+id/result_detail" android:layout_width="match_parent" android:layout_height="wrap_content"
+                    android:textColor="@color/navy" android:textSize="18sp" android:gravity="center" android:lineSpacingExtra="8dp"
+                    android:layout_marginTop="16dp" />
+                <TextView android:id="@+id/result_hint" android:layout_width="match_parent" android:layout_height="wrap_content"
+                    android:textColor="@color/muted" android:textSize="14sp" android:gravity="center" android:layout_marginTop="12dp" />
+            </LinearLayout>
+            <com.google.android.material.button.MaterialButton android:id="@+id/play_again_button"
+                android:layout_width="match_parent" android:layout_height="wrap_content" android:minHeight="56dp"
+                android:text="@string/play_again" android:layout_marginTop="28dp" />
+            <com.google.android.material.button.MaterialButton android:id="@+id/share_button"
+                style="@style/Widget.Material3.Button.OutlinedButton"
+                android:layout_width="match_parent" android:layout_height="wrap_content" android:minHeight="56dp"
+                android:text="@string/share_score" android:layout_marginTop="8dp" />
+        </LinearLayout>
+    </ScrollView>
+</LinearLayout>

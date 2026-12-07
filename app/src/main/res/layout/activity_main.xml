@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/root" android:layout_width="match_parent" android:layout_height="match_parent"
+    android:orientation="vertical">
+    <com.google.android.material.appbar.MaterialToolbar
+        android:id="@+id/toolbar" android:layout_width="match_parent" android:layout_height="?attr/actionBarSize"
+        app:title="@string/app_name" app:titleTextColor="@color/navy" />
+    <ScrollView android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="1"
+        android:fillViewport="true" android:clipToPadding="false">
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:orientation="vertical" android:padding="20dp">
+            <LinearLayout android:id="@+id/setup_panel" android:layout_width="match_parent"
+                android:layout_height="wrap_content" android:orientation="vertical">
+                <ImageView android:layout_width="80dp" android:layout_height="80dp" android:src="@drawable/ic_launcher"
+                    android:importantForAccessibility="no" android:layout_marginBottom="20dp" />
+                <TextView android:id="@+id/setup_title" style="@style/SectionTitle" android:layout_width="match_parent" android:layout_height="wrap_content"
+                    android:text="@string/setup_title" />
+                <TextView android:layout_width="match_parent" android:layout_height="wrap_content"
+                    android:layout_marginTop="14dp" android:text="@string/setup_intro" android:textSize="17sp"
+                    android:textColor="@color/muted" android:lineSpacingExtra="4dp" />
+                <TextView android:layout_width="match_parent" android:layout_height="wrap_content"
+                    android:layout_marginTop="22dp" android:background="@drawable/panel_background" android:padding="20dp"
+                    android:text="@string/game_rules" android:textSize="16sp" android:lineSpacingExtra="5dp" android:textColor="@color/navy" />
+                <TextView android:layout_width="match_parent" android:layout_height="wrap_content"
+                    android:layout_marginTop="24dp" android:text="@string/player_name_label" android:labelFor="@id/player_name"
+                    android:textStyle="bold" android:textColor="@color/navy" android:textSize="16sp" />
+                <EditText android:id="@+id/player_name" android:layout_width="match_parent" android:layout_height="wrap_content"
+                    android:minHeight="56dp" android:inputType="textPersonName|textCapWords"
+                    android:singleLine="true" android:maxLength="24" android:imeOptions="actionDone" android:autofillHints="name"
+                    android:textColor="@color/navy" android:textColorHint="@color/muted" />
+                <com.google.android.material.button.MaterialButton android:id="@+id/start_button"
+                    android:layout_width="match_parent" android:layout_height="wrap_content" android:minHeight="56dp"
+                    android:layout_marginTop="16dp" android:text="@string/start_game" android:textSize="17sp" />
+                <TextView android:layout_width="match_parent" android:layout_height="wrap_content"
+                    android:layout_marginTop="12dp" android:text="@string/hint_rule" android:textColor="@color/muted" android:textSize="14sp" />
+            </LinearLayout>
+            <LinearLayout android:id="@+id/game_panel" android:layout_width="match_parent"
+                android:layout_height="wrap_content" android:orientation="vertical" android:visibility="gone">
+                <TextView android:id="@+id/player_label" style="@style/SectionTitle" android:layout_width="match_parent"
+                    android:layout_height="wrap_content" android:textSize="24sp" />
+                <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+                    android:orientation="vertical" android:background="@drawable/panel_background"
+                    android:padding="16dp" android:layout_marginTop="16dp">
+                    <TextView android:id="@+id/score_text" android:layout_width="match_parent" android:layout_height="wrap_content"
+                        android:textColor="@color/teal" android:textSize="24sp" android:textStyle="bold" />
+                    <TextView android:id="@+id/moves_text" android:layout_width="match_parent" android:layout_height="wrap_content"
+                        android:layout_marginTop="6dp" android:textColor="@color/navy" android:textSize="17sp" />
+                    <TextView android:id="@+id/pairs_text" android:layout_width="match_parent" android:layout_height="wrap_content"
+                        android:layout_marginTop="4dp" android:textColor="@color/muted" android:textSize="16sp" />
+                </LinearLayout>
+                <TextView android:id="@+id/status_text" android:layout_width="match_parent" android:layout_height="wrap_content"
+                    android:minHeight="56dp" android:gravity="center_vertical" android:layout_marginTop="8dp"
+                    android:accessibilityLiveRegion="polite" android:textColor="@color/navy" android:textSize="16sp" />
+                <GridLayout android:id="@+id/board" android:layout_width="match_parent" android:layout_height="wrap_content"
+                    android:orientation="horizontal" android:columnCount="@integer/board_columns" />
+                <com.google.android.material.button.MaterialButton android:id="@+id/hide_hint_button"
+                    android:layout_width="match_parent" android:layout_height="wrap_content" android:minHeight="56dp"
+                    android:text="@string/hide_cards" android:visibility="gone" />
+                <com.google.android.material.button.MaterialButton android:id="@+id/view_results"
+                    android:layout_width="match_parent" android:layout_height="wrap_content" android:minHeight="56dp"
+                    android:layout_marginTop="12dp" android:text="@string/view_results" android:visibility="gone" />
+            </LinearLayout>
+        </LinearLayout>
+    </ScrollView>
+</LinearLayout>
